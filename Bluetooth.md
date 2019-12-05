@@ -1,0 +1,1 @@
+This section contains a sampling of Bluetooth application examples.
